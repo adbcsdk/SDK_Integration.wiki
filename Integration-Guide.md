@@ -16,6 +16,8 @@ dependencies {
 
 # Proguard 설정
 
+<pre>-dontwarn com.adbc.** 
+-keep class com.adbc.** { *; }</pre>
 
 # SDK 초기화
 
